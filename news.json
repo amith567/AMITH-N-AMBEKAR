@@ -1,0 +1,29 @@
+[
+    {
+        "id": "news_1792225624_1101",
+        "title": "tech",
+        "category": "news",
+        "summary": "latest news",
+        "content": "informaton of latest news",
+        "image": "",
+        "date": "2026-10-17"
+    },
+    {
+        "id": "news_1001",
+        "title": "Breakthrough in Artificial Intelligence Reshapes Tech Industry",
+        "category": "Technology",
+        "summary": "Engineers have unveiled a new neural network model capable of unprecedented reasoning and efficiency.",
+        "content": "Engineers have unveiled a new neural network model capable of unprecedented reasoning and efficiency. The system processes complex datasets at twice the speed while consuming forty percent less power than previous architectures. Major technology corporations are already planning to integrate this breakthrough into their enterprise software platforms. Analysts project that this technological leap will accelerate autonomous automation across manufacturing and medical research fields. The founding research team confirmed that the complete open-source codebase will be publicly released next month.",
+        "image": "https:\/\/images.unsplash.com\/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=800&q=80",
+        "date": "2026-10-15"
+    },
+    {
+        "id": "news_1002",
+        "title": "Global Renewable Energy Generation Reaches Historic High",
+        "category": "Environment",
+        "summary": "Solar and wind energy installations accounted for over fifty percent of total global power production this quarter.",
+        "content": "Solar and wind energy installations accounted for over fifty percent of total global power production this quarter. Updated statistics released by international climate monitors highlight unprecedented growth across European and Asian energy markets. Advanced grid infrastructure and low-cost battery storage solutions have significantly mitigated long-standing supply fluctuations. Environmental experts believe these figures signal a permanent shift away from fossil fuel reliance in major economic zones. Government agencies now aim to expand offshore wind initiatives to sustain this clean energy momentum.",
+        "image": "https:\/\/images.unsplash.com\/photo-1466611653911-95081537e5b7?auto=format&fit=crop&w=800&q=80",
+        "date": "2026-10-16"
+    }
+]
